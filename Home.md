@@ -2,6 +2,8 @@
 
 This guide will help you set up your development environment for CPL projects.
 
+`Ensure you have administrator privileges when installing packages`
+
 ## 1. Node.js Setup
 
 ### Step 1: Uninstall Existing Node.js (if applicable)
